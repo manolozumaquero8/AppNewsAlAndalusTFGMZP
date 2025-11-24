@@ -194,8 +194,7 @@ app/
 
 ## Autor
 
-Manuel Zumaquero – Ciclo DAM 
-
+Manuel Zumaquero
 ## Licencia
 
 Este proyecto está bajo la licencia MIT - consulta el archivo [LICENSE](LICENSE) para más detalles.
